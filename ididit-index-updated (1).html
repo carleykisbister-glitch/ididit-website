@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ididit — a personal corner of the internet.">
+  <meta name="theme-color" content="#100d12">
+  <title>ididit — a little corner of the dark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#100d12;--panel:#19141c;--panel2:#211a25;--ink:#f2eaf0;--muted:#b9aeba;--wine:#8f3d61;--rose:#d18ba7;--line:#493542;--gold:#c7a77b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 75% 5%,#382033 0,transparent 35%),radial-gradient(ellipse at 0 55%,#241b2a 0,transparent 40%),var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#100d12df;backdrop-filter:blur(14px);border-bottom:1px solid #49354288}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Cormorant Garamond",serif;font-size:2rem;letter-spacing:.09em;font-weight:700}.brand span{color:var(--rose)}
+    nav{display:flex;gap:26px;color:var(--muted);font-size:.88rem}nav a:hover,.text-link:hover{color:var(--rose)}
+    .hero{min-height:650px;display:grid;align-items:center;position:relative;padding:90px 0 110px;overflow:hidden}
+    .hero:after{content:"✦";position:absolute;right:7%;top:14%;font-size:clamp(130px,25vw,300px);color:#d18ba70b;line-height:1;pointer-events:none}
+    .eyebrow{color:var(--rose);text-transform:uppercase;letter-spacing:.25em;font-size:.72rem;font-weight:700}
+    h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:1.05;margin:0 0 20px}h1{font-size:clamp(4.5rem,12vw,9rem);letter-spacing:-.045em;max-width:850px}h1 em{font-weight:400;color:var(--rose)}h2{font-size:clamp(2.7rem,6vw,4.5rem)}h3{font-size:2rem}
+    .lead{font-size:1.1rem;color:var(--muted);max-width:570px;margin:0 0 32px}.actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border:1px solid var(--rose);background:var(--wine);color:#fff;border-radius:2px;font-weight:600;transition:.2s}.btn:hover{background:#a94e76;transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--rose);color:var(--rose)}
+    .hello-plaque{position:relative;display:inline-block;margin-top:42px;padding:20px 38px;background:#f8f4f7;color:#32113f;font-family:"UnifrakturMaguntia","Cormorant Garamond",serif;font-size:clamp(2.2rem,6vw,4rem);letter-spacing:.035em;line-height:1.1;text-align:center;box-shadow:0 10px 35px #0008;isolation:isolate}
+    .hello-plaque:before{content:"";position:absolute;inset:-9px;z-index:-1;border:5px solid #100d12;outline:2px solid #100d12;background:repeating-radial-gradient(circle at 0 0,#100d12 0 3px,transparent 3.5px 8px);background-size:14px 14px;clip-path:polygon(0 0,8% 2%,16% 0,24% 2%,32% 0,40% 2%,48% 0,56% 2%,64% 0,72% 2%,80% 0,88% 2%,100% 0,98% 12%,100% 24%,98% 36%,100% 48%,98% 60%,100% 72%,98% 84%,100% 100%,92% 98%,84% 100%,76% 98%,68% 100%,60% 98%,52% 100%,44% 98%,36% 100%,28% 98%,20% 100%,12% 98%,0 100%,2% 88%,0 76%,2% 64%,0 52%,2% 40%,0 28%,2% 16%)}
+    .hello-plaque:after{content:"";position:absolute;inset:5px;border:1px solid #32113f;pointer-events:none}
+    .sigil{position:absolute;right:11%;bottom:12%;width:150px;height:150px;border:1px solid #d18ba744;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:4rem;transform:rotate(-12deg)}
+    section{padding:90px 0;border-top:1px solid #49354266}.section-head{max-width:650px;margin-bottom:38px}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#211a25,#171219);border:1px solid var(--line);padding:28px;min-height:220px;position:relative}.card:before{content:"";position:absolute;top:0;left:28px;width:38px;height:2px;background:var(--rose)}.card .symbol{font-size:1.5rem;color:var(--gold);margin-bottom:18px}.card p{color:var(--muted);font-size:.94rem}
+    .about{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}.quote{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:var(--rose);line-height:1.2;border-left:1px solid var(--rose);padding-left:28px}.about-copy{color:var(--muted)}
+    .note{background:#1b151e;border:1px solid var(--line);padding:30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.note p{margin:0;color:var(--muted)}
+    footer{padding:35px 0;color:var(--muted);font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.heart{color:var(--rose)}
+    @media(max-width:760px){nav{gap:13px;font-size:.78rem}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:30px}.hero{min-height:590px}.sigil{width:90px;height:90px;font-size:2.5rem;right:7%;bottom:7%}.note{display:block}.note .btn{margin-top:20px}}
+    @media(max-width:430px){.nav{height:auto;min-height:68px;align-items:flex-start;padding:14px 0;gap:10px;flex-direction:column}nav{width:100%;justify-content:space-between}.hero{padding:75px 0 120px}h1{font-size:4.4rem}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">ididit<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#interests">My world</a><a href="#notes">Notes</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+  <section class="hero" id="home" style="border:0"><div class="wrap">
+    <div class="eyebrow">A little corner of the internet</div>
+    <h1>Not made to<br><em>fit in.</em></h1>
+    <p class="lead">A personal space for the things I love, the things I make, the lessons I learn and the life I'm creating — unapologetically my own.</p>
+    <div class="actions"><a class="btn" href="#about">Get to know me</a><a class="btn ghost" href="#interests">Explore my world</a></div>
+    <div class="hello-plaque">HELLO WORLD</div>
+  </div><div class="sigil" aria-hidden="true">✦</div></section>
+  <section id="about"><div class="wrap about"><div><div class="eyebrow">Behind the name</div><h2>This is <em style="color:var(--rose)">my</em> story.</h2><div class="quote">“I didn't come this far to become someone else.”</div></div><div class="about-copy"><p>Welcome to ididit — my own little space beyond the noise. A place to collect ideas, share pieces of my journey and celebrate the small wins as much as the big ones.</p><p>This site is yours to personalise. Replace this introduction with your own story: who you are, what matters to you, and what you want visitors to know.</p><p>There are no rules for becoming yourself. Start wherever you are.</p></div></div></section>
+  <section id="interests"><div class="wrap"><div class="section-head"><div class="eyebrow">Things that make me, me</div><h2>My little universe.</h2><p>Three starting points for the things you want to share. Rename these cards, add links, or turn them into galleries and blog posts.</p></div>
+    <div class="grid">
+      <article class="card"><div class="symbol">☾</div><h3>What I love</h3><p>Music, books, style, art, places and all the little obsessions that make life interesting.</p></article>
+      <article class="card"><div class="symbol">✧</div><h3>What I'm creating</h3><p>Projects, ideas, experiments and the things I'm brave enough to bring into the world.</p></article>
+      <article class="card"><div class="symbol">♱</div><h3>What I'm learning</h3><p>Life lessons, fresh starts, hard-won wisdom and reminders worth keeping.</p></article>
+    </div>
+  </div></section>
+  <section id="notes"><div class="wrap"><div class="section-head"><div class="eyebrow">A thought to keep</div><h2>Make your own magic.</h2></div><div class="note"><p>“The best chapter might be the one you haven't written yet.”<br><span style="font-size:.8rem;color:var(--gold)">— A reminder to myself</span></p><a class="btn ghost" href="#contact">Say hello</a></div></div></section>
+  <section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">The door is open</div><h2>Let's connect.</h2><p>Want to get in touch? Send me an email.</p></div><a class="btn" href="mailto:carley_k_isbister@hotmail.com?subject=Hello%20ididit">Email me</a><p style="color:var(--muted);font-size:.8rem;margin-top:12px">You can reach me at carley_k_isbister@hotmail.com.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ididit. Made with <span class="heart">♥</span> and a little rebellion.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
