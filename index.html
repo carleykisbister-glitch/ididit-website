@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap');
     :root{--bg:#100d12;--panel:#19141c;--panel2:#211a25;--ink:#f2eaf0;--muted:#b9aeba;--wine:#8f3d61;--rose:#d18ba7;--line:#493542;--gold:#c7a77b}
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 75% 5%,#382033 0,transparent 35%),radial-gradient(ellipse at 0 55%,#241b2a 0,transparent 40%),var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
@@ -30,6 +31,46 @@
     footer{padding:35px 0;color:var(--muted);font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.heart{color:var(--rose)}
     @media(max-width:760px){nav{gap:13px;font-size:.78rem}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:30px}.hero{min-height:590px}.sigil{width:90px;height:90px;font-size:2.5rem;right:7%;bottom:7%}.note{display:block}.note .btn{margin-top:20px}}
     @media(max-width:430px){.nav{height:auto;min-height:68px;align-items:flex-start;padding:14px 0;gap:10px;flex-direction:column}nav{width:100%;justify-content:space-between}.hero{padding:75px 0 120px}h1{font-size:4.4rem}}
+    
+.hello-plaque {
+  position: relative;
+  display: inline-block;
+  margin-top: 42px;
+  padding: 20px 38px;
+  background: #f8f4f7;
+  color: #32113f;
+  font-family: "Berkshire Swash", cursive;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  letter-spacing: .02em;
+  line-height: 1.2;
+  text-align: center;
+  isolation: isolate;
+  text-shadow:
+    2px 2px 0 #fff,
+    4px 5px 2px rgba(50,17,63,.35);
+}
+
+.hello-plaque::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  z-index: -1;
+  opacity: .55;
+  background:
+    radial-gradient(circle, #32113f 1px, transparent 2px) 0 0 / 9px 9px,
+    radial-gradient(circle, #32113f 1px, transparent 2px) 4px 4px / 9px 9px;
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+.hello-plaque::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(50,17,63,.35);
+  pointer-events: none;
+}
+    
   </style>
 </head>
 <body>
@@ -40,6 +81,7 @@
     <h1>Not made to<br><em>fit in.</em></h1>
     <p class="lead">A personal space for the things I love, the things I make, the lessons I learn and the life I'm creating — unapologetically my own.</p>
     <div class="actions"><a class="btn" href="#about">Get to know me</a><a class="btn ghost" href="#interests">Explore my world</a></div>
+ <div class="hello-plaque">HELLO WORLD</div>
   </div><div class="sigil" aria-hidden="true">✦</div></section>
   <section id="about"><div class="wrap about"><div><div class="eyebrow">Behind the name</div><h2>This is <em style="color:var(--rose)">my</em> story.</h2><div class="quote">“I didn't come this far to become someone else.”</div></div><div class="about-copy"><p>Welcome to ididit — my own little space beyond the noise. A place to collect ideas, share pieces of my journey and celebrate the small wins as much as the big ones.</p><p>This site is yours to personalise. Replace this introduction with your own story: who you are, what matters to you, and what you want visitors to know.</p><p>There are no rules for becoming yourself. Start wherever you are.</p></div></div></section>
   <section id="interests"><div class="wrap"><div class="section-head"><div class="eyebrow">Things that make me, me</div><h2>My little universe.</h2><p>Three starting points for the things you want to share. Rename these cards, add links, or turn them into galleries and blog posts.</p></div>
