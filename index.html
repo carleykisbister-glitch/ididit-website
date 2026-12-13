@@ -96,4 +96,17 @@
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> ididit. Made with <span class="heart">♥</span> and a little rebellion.</span><a href="#home">Back to top ↑</a></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  
+<!-- Supabase connection -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = "https://qkldlnzchjljdfckqgsx.supabase.co";
+const SUPABASE_KEY = "sb_publishable_5YyBI2_GYXUFdubLWWFfcQ_YV-WDTbQ";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+</script>
+  
 </body></html>
